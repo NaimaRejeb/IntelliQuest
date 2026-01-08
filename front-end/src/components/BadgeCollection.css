@@ -1,0 +1,260 @@
+.badges-loading {
+  padding: 2rem;
+  text-align: center;
+  color: #666;
+}
+
+.badge-collection {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.collection-header {
+  margin-bottom: 2rem;
+}
+
+.collection-header h2 {
+  margin: 0 0 1rem 0;
+  font-size: 2rem;
+  color: #333;
+}
+
+.collection-stats {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  color: white;
+}
+
+.badge-count {
+  font-size: 1.5rem;
+  font-weight: bold;
+  min-width: 100px;
+}
+
+.completion-bar {
+  flex: 1;
+  height: 16px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.completion-fill {
+  height: 100%;
+  background: white;
+  border-radius: 8px;
+  transition: width 0.5s ease;
+}
+
+.completion-text {
+  font-weight: 600;
+  min-width: 50px;
+  text-align: right;
+}
+
+.badge-filters {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.badge-filters button {
+  padding: 0.5rem 1rem;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.badge-filters button:hover {
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.badge-filters button.active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-color: transparent;
+}
+
+.badges-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.badge-card {
+  position: relative;
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 2px solid #f0f0f0;
+  transition: all 0.3s;
+  overflow: hidden;
+}
+
+.badge-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.badge-card.locked {
+  opacity: 0.6;
+  filter: grayscale(100%);
+}
+
+.badge-card.unlocked {
+  border-color: #667eea;
+  background: linear-gradient(to bottom, white 0%, #f8f9ff 100%);
+}
+
+.badge-card.unlocked::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.badge-icon {
+  font-size: 4rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.badge-info {
+  text-align: center;
+}
+
+.badge-name {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.25rem;
+  color: #333;
+}
+
+.badge-description {
+  margin: 0 0 1rem 0;
+  color: #666;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.badge-unlocked,
+.badge-locked {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.badge-unlocked {
+  background: #d4edda;
+  color: #155724;
+}
+
+.unlock-check {
+  font-size: 1.2rem;
+}
+
+.badge-locked {
+  background: #f0f0f0;
+  color: #999;
+}
+
+.lock-icon {
+  font-size: 1.2rem;
+}
+
+.badge-reward {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  color: #667eea;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.reward-icon {
+  font-size: 1.1rem;
+}
+
+.rarity-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 1.5rem;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.no-badges {
+  text-align: center;
+  padding: 3rem;
+  color: #999;
+  font-style: italic;
+}
+
+/* Rarity borders */
+.badge-card.rare.unlocked {
+  border-color: #4169E1;
+}
+
+.badge-card.epic.unlocked {
+  border-color: #9370DB;
+}
+
+.badge-card.legendary.unlocked {
+  border-color: #FFD700;
+  box-shadow: 0 4px 20px rgba(255, 215, 0, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .badge-collection {
+    padding: 1rem;
+  }
+
+  .badges-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1rem;
+  }
+
+  .collection-stats {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .badge-count {
+    min-width: auto;
+  }
+
+  .completion-text {
+    min-width: auto;
+  }
+}

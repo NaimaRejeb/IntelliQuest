@@ -1,0 +1,42 @@
+# Dépendances
+node_modules/
+**/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+*.egg-info/
+
+# Données et modèles (NE PAS VERSIONNER)
+custom_gpt2/
+rag_storage/
+uploads/
+data/
+datasets/
+*.h5
+*.pkl
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+
+# Environnement
+.env
+**/.env
+
+# Build
+dist/
+build/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

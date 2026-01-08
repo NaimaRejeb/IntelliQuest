@@ -1,0 +1,91 @@
+/* ============================================
+   APP LAYOUT - STRUCTURE MODERNE
+   ============================================ */
+
+.app {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Layout avec Navbar en haut */
+.app-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-top: 70px; /* Hauteur de la navbar */
+}
+
+/* Container principal pour les pages */
+.page-container {
+  flex: 1;
+  max-width: 100%;
+  padding: var(--spacing-2xl);
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Messages d'erreur et succès */
+.error-message {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.1), rgba(220, 38, 38, 0.1));
+  color: var(--danger-400);
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  font-size: var(--font-sm);
+  border-left: 4px solid var(--danger-500);
+  margin-bottom: var(--spacing-lg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.success-message {
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.1), rgba(22, 163, 74, 0.1));
+  color: var(--success-400);
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  font-size: var(--font-sm);
+  border-left: 4px solid var(--success-500);
+  margin-bottom: var(--spacing-lg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.info-message {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(79, 70, 229, 0.1));
+  color: var(--primary-400);
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  font-size: var(--font-sm);
+  border-left: 4px solid var(--primary-500);
+  margin-bottom: var(--spacing-lg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* Links */
+.link {
+  color: var(--primary-400);
+  text-decoration: none;
+  font-weight: var(--font-weight-semibold);
+  transition: all var(--transition-fast);
+  position: relative;
+}
+
+.link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary-400);
+  transition: width var(--transition-fast);
+}
+
+.link:hover {
+  color: var(--primary-300);
+}
+
+.link:hover::after {
+  width: 100%;
+}

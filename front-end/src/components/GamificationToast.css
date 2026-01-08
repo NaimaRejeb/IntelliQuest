@@ -1,0 +1,144 @@
+.gamification-toast-container {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  z-index: 10000;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.toast-notification {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  color: white;
+  font-weight: 500;
+  animation: slideIn 0.3s ease-out, slideOut 0.3s ease-in 4.7s;
+  min-width: 320px;
+  max-width: 400px;
+  pointer-events: auto;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOut {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+}
+
+.toast-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.toast-message {
+  font-size: 14px;
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+.toast-total {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #ffd700;
+  line-height: 1.4;
+}
+
+.toast-level {
+  font-size: 13px;
+  margin-bottom: 8px;
+  color: #e0e0e0;
+  line-height: 1.4;
+}
+
+.toast-encouragement {
+  font-size: 12px;
+  font-style: italic;
+  color: #fff;
+  margin-top: 4px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  line-height: 1.4;
+}
+
+.toast-content strong {
+  font-weight: 700;
+  color: #ffd700;
+}
+
+.toast-xp {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.toast-badge {
+  background: linear-gradient(135deg, #ffd89b 0%, #19547b 100%);
+}
+
+.toast-icon {
+  font-size: 24px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.toast-badge-icon {
+  font-size: 32px;
+  animation: bounce 0.5s ease-in-out;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.toast-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.toast-message {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.toast-reason,
+.toast-badge-name {
+  font-size: 12px;
+  opacity: 0.9;
+  font-weight: 400;
+}
+
+/* Dark theme adjustments */
+@media (prefers-color-scheme: dark) {
+  .toast-notification {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  }
+}
