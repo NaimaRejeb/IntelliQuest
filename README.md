@@ -1,31 +1,3 @@
-#Exécution
-# NLP Project
-
-## Installation
-
-### Backend (Node.js)
-```bash
-cd backend
-npm install
-cp .env.example .env
-npm start
-```
-
-### Frontend
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-### Python Backend
-```bash
-cd python-backend
-python -m venv venv
-source venv/bin/activate  # Sur Windows: venv\Scripts\activate
-pip install -r requirements.txt
-python app_rag.py
-```
 
 # 🤖 NLP GPT-2 Training Dashboard
 
